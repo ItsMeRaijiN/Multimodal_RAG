@@ -1,0 +1,26 @@
+# przykładowy config, eksperyment go zapisuje
+experiment:
+  name: clip-baseline-vidore
+  seed: 42
+
+strategy:
+  name: clip            # clip | siglip | colpali | fake (CI)
+  model: openai/clip-vit-base-patch32
+  device: cuda          # cuda | cpu
+
+chunking:
+  name: fixed           # fixed | page | semantic
+  size: 512
+  overlap: 64
+
+dataset:
+  name: vidore
+  split: test
+
+retrieval:
+  top_k: 10
+
+metrics: ["recall@1", "recall@5", "recall@10", "mrr@10", "ndcg@10"]
+
+output:
+  dir: experiments/results

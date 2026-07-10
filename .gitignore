@@ -1,0 +1,39 @@
+# --- środowiska / sekrety ---
+.env
+.venv/
+venv/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- narzędzia ---
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- dane ---
+data/*
+!data/.gitkeep
+
+# --- wyniki eksperymentów ---
+experiments/results/*.parquet
+experiments/notebooks/.ipynb_checkpoints/
+
+# --- cache modeli HF ---
+.cache/
+
+# --- Claude Code ---
+.claude/
+
+# --- system ---
+.DS_Store
+Thumbs.db
+
+.idea/
